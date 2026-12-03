@@ -9,11 +9,6 @@ permalink: /resume/
 
 Firmware Engineer skilled in Python, C/C++, C#, RTOS, and Embedded Systems with 2+ years experience in the wireless industry; 1+ years in the Powersports and automation industry. Professional with a Bachelor's Degree in Computer Engineering from the University Of Minnesota, Twin Cities.
 
-
-H1-B Visa Holder
-
-
-
 <!-- Education</p>-->
 <h1>Education</h1>
 <h2>Bachelor of Science (BS) Computer Engineering</h2>
@@ -50,7 +45,7 @@ Mar 2020 – Present</h2>
 <ul class="work-list">
 	<li>Maintained STM32L4A6 (ARM Cortex M4) C code including unit tests, TCP/IP, UDP, and CAN (j1939) protocols</li>
 	<li>Periodically released firmware packages to customers encompassing 3G/4G, satellite, and cellular IoT technology</li>
-	<li>7Continued assistance to co-workers with Python, firmware/hardware configurations, etc.</li>
+	<li>Continued assistance to co-workers with Python, firmware/hardware configurations, etc.</li>
 </ul>
 
 <h2>Engineer I, Test

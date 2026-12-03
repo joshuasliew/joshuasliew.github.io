@@ -8,12 +8,12 @@ tag:
 - AI
 ---
 
-![spaceship](https://liewsanmin.github.io/images/alien_world/spaceship.jpg)
+![spaceship]({{ "/images/alien_world/spaceship.jpg" | relative_url }})
 *Created by Dall-E*
 
 Are you looking to add a fun and interactive element to your game development project? Look no further, because using Python and [OpenAI's API](https://beta.openai.com/docs/introduction), you can easily add artificial intelligence (AI) to your game to create a unique and engaging experience for your players.
 
-Here is the [repo](https://github.com/liewsanmin/text_based_world/)!
+Here is the [repo](https://github.com/joshuasliew/text_based_world/)!
 
 In the sections below, we see the design and implementation of a virtual text-based game where the player is stranded on an alien planet and must navigate through various locations in order to escape. The player is given math puzzles to solve at each location, and if they answer correctly, they are congratulated and can move on to the next location.
 
@@ -135,15 +135,15 @@ Below are some of the screenshots of the game :)
 
 If you answer all the puzzles correctly, you end the game after getting into the final location. The portal back home!
 
-![prompt_1](https://liewsanmin.github.io/images/alien_world/prompt_1.jpg)
-![prompt_2](https://liewsanmin.github.io/images/alien_world/prompt_2.jpg)
-![prompt_3](https://liewsanmin.github.io/images/alien_world/prompt_3.jpg)
-![prompt_4](https://liewsanmin.github.io/images/alien_world/prompt_4.jpg)
+![prompt_1]({{ "/images/alien_world/prompt_1.jpg" | relative_url }})
+![prompt_2]({{ "/images/alien_world/prompt_2.jpg" | relative_url }})
+![prompt_3]({{ "/images/alien_world/prompt_3.jpg" | relative_url }})
+![prompt_4]({{ "/images/alien_world/prompt_4.jpg" | relative_url }})
 
 But if you answer one of them incorrectly, the AI asks you to try again:
 
-![retry](https://liewsanmin.github.io/images/alien_world/retry.jpg)
+![retry]({{ "/images/alien_world/retry.jpg" | relative_url }})
 
 And if you're stuck on a puzzle. You can always ask for hints, how cool is that!?!
 
-![hint](https://liewsanmin.github.io/images/alien_world/hint.jpg)
+![hint]({{ "/images/alien_world/hint.jpg" | relative_url }})

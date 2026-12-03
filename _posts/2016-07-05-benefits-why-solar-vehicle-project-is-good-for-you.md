@@ -72,6 +72,6 @@ if you want to find something to do during summer with a feel of cars.
 The advantages are endless if you think about it. You get the point!
 
 
-[1]: /images/svpBenefits/pcb1.jpg
-[2]: /images/svpBenefits/pcb2.jpg
-[3]: /images/svpBenefits/solarCar.jpg
+[1]: {{ "/images/svpBenefits/pcb1.jpg" | relative_url }}
+[2]: {{ "/images/svpBenefits/pcb2.jpg" | relative_url }}
+[3]: {{ "/images/svpBenefits/solarCar.jpg" | relative_url }}

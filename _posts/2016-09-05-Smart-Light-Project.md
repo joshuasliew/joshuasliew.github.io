@@ -48,9 +48,9 @@ on setting up your Photon.
 
 ## Coding the Photon
 
-You can clone the [repo](https://github.com/liewsanmin/smartBulb) or
+You can clone the [repo](https://github.com/joshuasliew/smartBulb) or
 download it. Once you have the code, you can program the microcontroller via the
-[Particle's](build.particle.io) main IDE. The simple explanation of this is that
+[Particle's](https://build.particle.io) main IDE. The simple explanation of this is that
 they communicate all data via the Cloud :D
 
 ## Web Interface
@@ -64,5 +64,5 @@ Go ahead and click the options and click 'Do It!'. Good work! You built a smart
 light. It is really amazing to see how convenient it is for us to build one as
 technology continues to improve.
 
-[1]: https://liewsanmin.github.io/images/smartLight/circuitBoardLayout.png
-[2]: https://liewsanmin.github.io/images/smartLight/myCircuitBoard.jpg
+[1]: {{ "/images/smartLight/circuitBoardLayout.png" | relative_url }}
+[2]: {{ "/images/smartLight/myCircuitBoard.jpg" | relative_url }}

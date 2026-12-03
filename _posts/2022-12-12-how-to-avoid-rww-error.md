@@ -82,4 +82,4 @@ The `write_application_to_ram` function or the main method creates an array or b
 
 Additionally, it may be necessary to incorporate error detection and correction mechanisms into the software, to ensure that any corrupted data can be detected and repaired before it causes problems. This can help to reduce the likelihood of data loss or other issues due to RWW errors.
 
-[1]: https://liewsanmin.github.io/images/gRPC/gundam.jpg
+[1]: {{ "/images/gRPC/gundam.jpg" | relative_url }}

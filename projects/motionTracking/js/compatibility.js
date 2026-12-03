@@ -28,15 +28,9 @@ var compatibility = (function() {
 		},
 
 		getUserMedia = function(options, success, error) {
-			var getUserMedia =
-				window.navigator.getUserMedia ||
-				window.navigator.mozGetUserMedia ||
-				window.navigator.webkitGetUserMedia ||
-				function(options, success, error) {
-					error();
-				};
-
-			return getUserMedia.call(window.navigator, options, success, error);
+			/* mediaDevices only exists on HTTPS pages and localhost */
+			if (!navigator.mediaDevices) return error(new Error('Camera not available'));
+			navigator.mediaDevices.getUserMedia(options).then(success, error);
 		};
 
 	return {

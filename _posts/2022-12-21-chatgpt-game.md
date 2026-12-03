@@ -10,7 +10,7 @@ tag:
 
 ![Markdown Image][1]
 
-Are you an aspiring game developer looking to create your own epic [text-based adventure game](https://github.com/liewsanmin/text_based_world/)? Look no further, because ChatGPT is here to help!
+Are you an aspiring game developer looking to create your own epic [text-based adventure game](https://github.com/joshuasliew/text_based_world/)? Look no further, because ChatGPT is here to help!
 
 First, let's start by outlining the basic structure of our game. We'll have a player character who is stranded on an alien planet and must navigate through various locations to find resources and repair their spaceship in order to return home. To make things more interesting, we'll also include a variety of strange creatures and objects that the player can interact with.
 
@@ -58,5 +58,5 @@ Developer: Joshua Liew
  ***
 ```
 
-[1]: https://liewsanmin.github.io/images/alien_world/spaceship.jpg
-[2]: https://liewsanmin.github.io/images/alien_world/welcome_prompt.jpg
+[1]: {{ "/images/alien_world/spaceship.jpg" | relative_url }}
+[2]: {{ "/images/alien_world/welcome_prompt.jpg" | relative_url }}

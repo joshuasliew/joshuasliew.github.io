@@ -31,6 +31,6 @@ passionate and all fired up about what they are working on!
 ![Markdown Image][2]
 ![Markdown Image][3]
 
-[1]: /images/polaris/1.jpg
-[2]: /images/polaris/2.jpg
-[3]: /images/polaris/3.jpg
+[1]: {{ "/images/polaris/1.jpg" | relative_url }}
+[2]: {{ "/images/polaris/2.jpg" | relative_url }}
+[3]: {{ "/images/polaris/3.jpg" | relative_url }}

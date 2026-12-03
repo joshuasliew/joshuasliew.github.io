@@ -47,5 +47,5 @@ and exposure.
 ![Markdown Image][2]
 *Complete and working Color Sensor!*
 
-[1]: /images/coop/millingMachine.jpg
-[2]: /images/coop/pcb.jpg
+[1]: {{ "/images/coop/millingMachine.jpg" | relative_url }}
+[2]: {{ "/images/coop/pcb.jpg" | relative_url }}

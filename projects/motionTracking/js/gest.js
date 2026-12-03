@@ -31,9 +31,6 @@
 window.gest = (function (window) {
 	"use strict";
 
-	//setup getUserMedia - this could screw up another implementation of getUserMedia on the page, but really, they shouldn't be using the camera for anything else
-	navigator.getUserMedia = navigator.getUserMedia || navigator.webkitGetUserMedia || navigator.mozGetUserMedia || navigator.msGetUserMedia;
-
 	//initialise default settings
 	var	settings = {
 		framerate: 25,
@@ -119,7 +116,7 @@ window.gest = (function (window) {
 		video = document.createElement('video');
 		canvas = document.createElement('canvas');
 
-		if (!!video.canPlayType && !!(canvas.getContext && canvas.getContext('2d')) && !!navigator.getUserMedia) { //check browser support
+		if (!!video.canPlayType && !!(canvas.getContext && canvas.getContext('2d')) && !!navigator.mediaDevices) { //check browser support
 			//setup DOM elements
 			
 			video.width = 300;
@@ -542,19 +539,18 @@ window.gest = (function (window) {
 		//check to see if we are already running
 		if (!video || !(video.paused || video.ended || video.seeking || video.readyState < video.HAVE_FUTURE_DATA)) { throwError(2); return false; }
 		
-		navigator.getUserMedia(
+		navigator.mediaDevices.getUserMedia(
 			// constraints
 			{
 				audio: false,
 				video: true
-			},
-
+			}
+		).then(
 			// successCallback
 			function(_LocalMediaStream) {
 				stream = _LocalMediaStream;
 
-				window.URL = window.URL || window.webkitURL;
-				video.src = window.URL.createObjectURL(stream);
+				video.srcObject = stream;
 
 				utils.addEventListener('canplaythrough', video,
 					//play the video once it can play through
@@ -581,26 +577,28 @@ window.gest = (function (window) {
 
 			// errorCallback
 			function(error) {
-				if (error.PERMISSION_DENIED || error.name === 'PERMISSION_DENIED') {
+				if (error.name === 'NotAllowedError') {
 					throwError(10, error);
-				} else if (error.NOT_SUPPORTED_ERROR || error.name === 'NOT_SUPPORTED_ERROR') {
+				} else if (error.name === 'NotSupportedError') {
 					throwError(11, error);
-				} else if (error.MANDATORY_UNSATISFIED_ERROR || error.name === 'MANDATORY_UNSATISFIED_ERROR') {
+				} else if (error.name === 'OverconstrainedError') {
 					throwError(12, error);
 				} else {
 					throwError(13, error);
 			}
 		});
 
-		return !!navigator.getUserMedia;
+		return !!navigator.mediaDevices;
 	};
 
 	/* @public */
 	gest.prototype.stop = function () {
 		if (!gestIsInitialised || !userHasAskedToStart) { return false; }
 
-		if (video) { video.src = ''; }
-		return !!stream.stop();
+		if (video) { video.srcObject = null; }
+		if (!stream) { return false; }
+		stream.getTracks().forEach(function(track) { track.stop(); });
+		return true;
 	};
 
 	/* @public */

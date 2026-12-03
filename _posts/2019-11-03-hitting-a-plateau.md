@@ -41,4 +41,4 @@ Here's some flowers
 ![Markdown Image][1]
 *Source: https://www.trulygeeky.com/most-beautiful-flowers/*
 
-[1]: https://liewsanmin.github.io/images/growthPlateau/flower.jpg
+[1]: {{ "/images/growthPlateau/flower.jpg" | relative_url }}

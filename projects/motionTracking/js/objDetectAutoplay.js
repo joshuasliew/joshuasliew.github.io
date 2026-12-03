@@ -33,25 +33,21 @@ var autoplay = function() {
     getScripts([
         '../motionTracking/js/compatibility.js',
         '../motionTracking/js/objectdetect.js',
-        '../motionTracking/js/objectdetect.handfist.js',
-        '../motionTracking/js/jquery.js'],
+        '../motionTracking/js/objectdetect.handfist.js'],
 
         function() {
-            var canvas = $('<canvas style="position: fixed; z-index: 1001;top: 10px; right: 10px; opacity: 0.9">').get(0),
+            var canvas = document.createElement('canvas'),
                 context = canvas.getContext('2d'),
                 video = document.createElement('video'),
                 fist_pos_old,
                 detector;
 
-            document.getElementsByTagName('body')[0].appendChild(canvas);
+            canvas.style.cssText = 'position: fixed; z-index: 1001; top: 10px; right: 10px; opacity: 0.9';
+            document.body.appendChild(canvas);
 
             try {
                 compatibility.getUserMedia({video: true}, function(stream) {
-                    try {
-                        video.src = compatibility.URL.createObjectURL(stream);
-                    } catch (error) {
-                        video.src = stream;
-                    }
+                    video.srcObject = stream;
                     compatibility.requestAnimationFrame(play);
                 }, function (error) {
                     alert("WebRTC not available");

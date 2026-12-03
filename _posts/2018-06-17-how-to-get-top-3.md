@@ -37,10 +37,10 @@ Here's how:
 
 If you follow these 5 steps. You will succeed
 
-[7]: https://liewsanmin.github.io/images/top3/thumbnail.jpg
-[1]: https://liewsanmin.github.io/images/top3/list.png
-[2]: https://liewsanmin.github.io/images/top3/rapport.jpg
-[3]: https://liewsanmin.github.io/images/top3/design.jpg
-[4]: https://liewsanmin.github.io/images/top3/design1.jpg
-[5]: https://liewsanmin.github.io/images/top3/boss.jpg
-[6]: https://liewsanmin.github.io/images/top3/cert.jpg
+[7]: {{ "/images/top3/thumbnail.jpg" | relative_url }}
+[1]: {{ "/images/top3/list.png" | relative_url }}
+[2]: {{ "/images/top3/rapport.jpg" | relative_url }}
+[3]: {{ "/images/top3/design.jpg" | relative_url }}
+[4]: {{ "/images/top3/design1.jpg" | relative_url }}
+[5]: {{ "/images/top3/boss.jpg" | relative_url }}
+[6]: {{ "/images/top3/cert.jpg" | relative_url }}

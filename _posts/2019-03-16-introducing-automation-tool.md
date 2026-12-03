@@ -62,6 +62,4 @@ serialNumber = result.serialNumber
 
 Cool eyh? 
 
-<!-- [1]: http://localhost:4000/images/gRPC/gundam.jpg -->
-
-[1]: https://liewsanmin.github.io/images/gRPC/gundam.jpg
+[1]: {{ "/images/gRPC/gundam.jpg" | relative_url }}

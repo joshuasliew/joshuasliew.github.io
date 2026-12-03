@@ -9,7 +9,7 @@ tag:
 - python
 ---
 
-To understand the stock market, my elder brother Anthony gives me monthly
+To understand the stock market, my elder brother gives me monthly
 assignments to research the stock exchange in Malaysia. And I have to report
 2 to 3 stocks and give legit reasons why I chose them before purchasing one.
 But my monthly research involves repeating the same steps:
@@ -163,5 +163,5 @@ compileStocksAndLinks()
 openPriceTargetLink()
 {% endhighlight %}
 
-[1]: https://liewsanmin.github.io/images/scrape/allPriceTarget.jpg
-[2]: https://liewsanmin.github.io/images/scrape/scrapeResult.png
+[1]: {{ "/images/scrape/allPriceTarget.jpg" | relative_url }}
+[2]: {{ "/images/scrape/scrapeResult.png" | relative_url }}

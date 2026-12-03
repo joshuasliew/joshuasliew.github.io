@@ -1,16 +1,7 @@
-source 'http://rubygems.org'
+source "https://rubygems.org"
 
-gem 'github-pages'
-gem 'rake'
-gem 'rouge'
-gem 'pygments.rb'
-gem 'jekyll'
-gem 'html-proofer'
-gem 'jemoji'
-gem 'jekyll-mentions'
-gem 'jekyll-seo-tag'
-gem 'jekyll-feed'
-gem 'jekyll-sitemap'
-gem 'jekyll-gist'
+# The same gem set GitHub Pages builds with. Requires Ruby 3.x (not 4).
+gem "github-pages", ">= 232", group: :jekyll_plugins
 
-gem "webrick", "~> 1.7"
+# Not bundled with Ruby 3+; needed by `jekyll serve`.
+gem "webrick"

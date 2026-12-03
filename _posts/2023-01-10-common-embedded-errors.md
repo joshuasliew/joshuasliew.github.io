@@ -8,7 +8,7 @@ tag:
 - engineering
 ---
 
-![spaceship](https://liewsanmin.github.io/images/common_embedded/flower.png)
+![spaceship]({{ "/images/common_embedded/flower.jpg" | relative_url }})
 *Created by Dall-E*
 
 Embedded development can be a tricky and challenging process. In this blog post, we'll dive deep into the world of embedded errors and explore the common mistakes and issues that can arise. From memory errors to poorly defined variables, we'll cover it all. Join me as I share a real-life experience of my team's journey in navigating the embedded world, and discover the lessons we learned along the way. 
